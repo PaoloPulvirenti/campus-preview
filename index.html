@@ -28,6 +28,7 @@
       "name": "Presidium",
       "url": "https://presidium-app.com/",
       "email": "paolo@presidium-app.com",
+      "telephone": "+39 340 310 4760",
       "areaServed": "IT"
     },
     {
@@ -145,6 +146,16 @@
   .head.center{margin-left:auto;margin-right:auto;text-align:center}
   .head h2{margin-top:12px}
   .head .lead{margin-top:16px}
+
+  /* video */
+  .video-box{max-width:960px;margin:0 auto}
+  .video-box .frame{box-shadow:var(--shadow-lg);border:1px solid var(--line)}
+  .video-box video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:var(--ink)}
+  .video-cta{display:flex;align-items:center;justify-content:center;gap:14px 24px;flex-wrap:wrap;margin-top:32px}
+  .video-cta .tel{display:inline-flex;align-items:center;gap:9px;font-size:16.5px;color:var(--muted)}
+  .video-cta .tel svg{color:var(--brand)}
+  .video-cta .tel a{color:var(--brand);font-weight:700;text-decoration:none;white-space:nowrap}
+  .video-cta .tel a:hover{text-decoration:underline}
 
   /* problems */
   .probs{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
@@ -381,7 +392,7 @@
       <p class="lead">Dipendenti, contratti, buste paga e presenze in un unico programma, con il nome della vostra scuola. Il PDF del consulente si divide da solo e ogni dipendente riceve la sua busta paga per email.</p>
       <div class="hero-cta">
         <a class="btn btn-white" href="#contatti">Richiedi una dimostrazione <svg class="i"><use href="#i-arrow"/></svg></a>
-        <a class="btn btn-outline" href="#funzioni">Guarda cosa fa</a>
+        <a class="btn btn-outline" href="#video">Guarda il video · 1:24</a>
       </div>
       <ul class="hero-facts">
         <li><svg class="i"><use href="#i-check"/></svg>In uso ogni giorno in una scuola</li>
@@ -396,6 +407,29 @@
       </div>
       <div class="chip c1" aria-hidden="true"><span class="dot" style="background:var(--amber-soft);color:var(--amber)"><svg class="i"><use href="#i-clock"/></svg></span><span>Contratto in scadenza<small>tra 15 giorni · Apri scheda</small></span></div>
       <div class="chip c2" aria-hidden="true"><span class="dot" style="background:var(--brand-soft);color:var(--brand)"><svg class="i"><use href="#i-mail"/></svg></span><span>4 buste paga da inviare<small>18 su 22 già inviate</small></span></div>
+    </div>
+  </div>
+</section>
+
+<!-- VIDEO -->
+<section class="blk" id="video" aria-labelledby="v-title">
+  <div class="wrap">
+    <div class="head center rv">
+      <p class="kicker">In un minuto e mezzo</p>
+      <h2 id="v-title">Guardate Presidium al lavoro</h2>
+      <p class="lead">Le buste paga che si dividono e partono, i contratti in scadenza, le presenze del mese. I dati sono di una scuola di esempio.</p>
+    </div>
+    <div class="video-box rv">
+      <div class="frame">
+        <video controls playsinline preload="none" poster="video/presidium-video.webp" width="1920" height="1080" aria-label="Video di presentazione di Presidium, 1 minuto e 24 secondi, con sottotitoli">
+          <source src="video/presidium-video.mp4" type="video/mp4">
+          <a href="video/presidium-video.mp4">Scarica il video di presentazione (MP4, 6 MB)</a>
+        </video>
+      </div>
+    </div>
+    <div class="video-cta rv">
+      <a class="btn btn-primary" href="#contatti">Richiedi una dimostrazione <svg class="i"><use href="#i-arrow"/></svg></a>
+      <span class="tel"><svg class="i"><use href="#i-phone"/></svg>oppure chiamate il <a href="tel:+393403104760">340 310 4760</a></span>
     </div>
   </div>
 </section>
@@ -661,7 +695,8 @@
       <p class="lead">Lasciate i vostri dati: vi ricontatto per una dimostrazione gratuita e senza impegno.</p>
       <ul class="clist">
         <li><span class="k"><svg class="i"><use href="#i-clock"/></svg></span><div><b>Risposta entro un giorno lavorativo</b><span>Vi scrivo o vi chiamo per fissare la dimostrazione.</span></div></li>
-        <li><span class="k"><svg class="i"><use href="#i-pc"/></svg></span><div><b>A distanza, sul vostro caso</b><span>Bastano mezz'ora e un collegamento video.</span></div></li>
+        <li><span class="k"><svg class="i"><use href="#i-pc"/></svg></span><div><b>Di persona o in videochiamata</b><span>Bastano mezz'ora, sul caso della vostra scuola.</span></div></li>
+        <li><span class="k"><svg class="i"><use href="#i-phone"/></svg></span><div><b>Preferite chiamare?</b><span><a href="tel:+393403104760">340 310 4760</a></span></div></li>
         <li><span class="k"><svg class="i"><use href="#i-mail"/></svg></span><div><b>Preferite scrivere?</b><span><a href="mailto:paolo@presidium-app.com">paolo@presidium-app.com</a></span></div></li>
       </ul>
     </div>
@@ -697,7 +732,7 @@
     <div class="ft-in">
       <a class="logo" href="#top"><span class="logo-mark" aria-hidden="true">P</span><span><b>Presidium</b><small>Personale e buste paga per le scuole</small></span></a>
       <nav class="ft-links" aria-label="Collegamenti">
-        <a href="#funzioni">Cosa fa</a><a href="#prezzi">Prezzi</a><a href="#domande">Domande</a><a href="/buste-paga-dipendenti">Buste paga</a><a href="/gestionale-personale-scuola">Gestionale del personale</a><a href="/cooperative-scolastiche">Cooperative</a><a href="/privacy">Privacy</a><a href="/termini">Termini</a><a href="mailto:paolo@presidium-app.com">paolo@presidium-app.com</a>
+        <a href="#funzioni">Cosa fa</a><a href="#prezzi">Prezzi</a><a href="#domande">Domande</a><a href="/buste-paga-dipendenti">Buste paga</a><a href="/gestionale-personale-scuola">Gestionale del personale</a><a href="/cooperative-scolastiche">Cooperative</a><a href="/privacy">Privacy</a><a href="/termini">Termini</a><a href="mailto:paolo@presidium-app.com">paolo@presidium-app.com</a><a href="tel:+393403104760">340 310 4760</a>
       </nav>
     </div>
     <p class="ft-bottom">© 2026 Presidium · Paolo Pulvirenti</p>

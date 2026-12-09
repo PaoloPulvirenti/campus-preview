@@ -62,6 +62,7 @@ h3{color:var(--ink);font-size:19px;line-height:1.3;font-weight:700}
 
 .ticks{list-style:none;margin-top:22px;display:flex;flex-direction:column;gap:13px}
 .ticks li{display:flex;gap:12px;align-items:flex-start}
+.ticks li span{min-width:0;overflow-wrap:anywhere}
 .ticks li svg{width:22px;height:22px;color:var(--brand);background:var(--brand-soft);border-radius:50%;padding:4px;margin-top:2px;stroke-width:2.4}
 
 .passi{list-style:none;counter-reset:p;display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:36px}
@@ -94,6 +95,7 @@ h3{color:var(--ink);font-size:19px;line-height:1.3;font-weight:700}
 .invito{background:var(--brand);color:#dfe6f8;border-radius:var(--r-lg);padding:44px 48px;display:flex;gap:28px;align-items:center;justify-content:space-between;flex-wrap:wrap}
 .invito h2{color:#fff;margin-top:0;font-size:clamp(26px,2.8vw,34px)}
 .invito p{margin-top:8px;max-width:560px}
+.invito a.tel{color:#fff;font-weight:700;white-space:nowrap}
 
 .altre{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
 .altre a{display:flex;justify-content:space-between;align-items:center;gap:14px;text-decoration:none;color:var(--ink);font-weight:650;background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px}
